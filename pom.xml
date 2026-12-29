@@ -15,6 +15,7 @@
         <maven.compiler.target>1.8</maven.compiler.target>
         <maven.compiler.source>1.8</maven.compiler.source>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <opendma.version>0.9-SNAPSHOT</opendma.version>
     </properties>
 
     <scm>
@@ -33,7 +34,7 @@
         <dependency>
             <groupId>org.opendma</groupId>
             <artifactId>opendma-api</artifactId>
-            <version>0.9-SNAPSHOT</version>
+            <version>${opendma.version}</version>
         </dependency>
     </dependencies>
 
